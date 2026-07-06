@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream font-lato text-base text-brown-dark antialiased;
+  }
+
+  ::selection {
+    @apply bg-gold/30 text-brown-dark;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply mb-3 inline-block font-lato text-xs font-bold uppercase tracking-[0.2em] text-gold;
+  }
+
+  .section-title {
+    @apply font-playfair text-[32px] font-semibold leading-tight text-brown-dark sm:text-[42px];
+  }
+
+  .section-subtitle {
+    @apply mt-4 font-lato text-base leading-relaxed text-brown-medium sm:text-lg;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-brown px-6 py-3 font-lato text-sm font-semibold text-white shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:bg-brown-dark hover:shadow-lift focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-white/80 bg-white/10 px-6 py-3 font-lato text-sm font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white hover:text-brown-dark focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-brown bg-transparent px-6 py-3 font-lato text-sm font-semibold text-brown transition-all duration-300 hover:bg-brown hover:text-white focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 hover:-translate-y-2 hover:shadow-lift;
+  }
+
+  .form-input {
+    @apply w-full rounded-xl border border-border bg-white/80 px-4 py-3.5 font-lato text-brown-dark backdrop-blur-sm transition-all duration-300 placeholder:text-brown-medium/50 focus:border-gold focus:bg-white focus:outline-none focus:ring-4 focus:ring-gold/15;
+  }
+
+  .glass {
+    @apply border border-white/20 bg-white/70 backdrop-blur-xl;
+  }
+
+  .image-overlay {
+    @apply absolute inset-0 bg-gradient-to-t from-brown-dark/80 via-brown-dark/20 to-transparent;
+  }
+
+  .menu-dots {
+    @apply mx-3 flex-1 border-b border-dotted border-gold/50;
+  }
+}
+
+@layer utilities {
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+  .animate-delay-600 { animation-delay: 600ms; }
+}
